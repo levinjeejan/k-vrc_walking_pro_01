@@ -1,6 +1,6 @@
 # K-VRC Walking Robot
 
-Prototype materials for a walking-robot project, including Gazebo world files and 3D model assets.
+Archived walking-robot prototype assets, including Gazebo simulation files and 3D models.
 
 ## Contents
 
@@ -11,4 +11,3 @@ Prototype materials for a walking-robot project, including Gazebo world files an
 ## Status
 
 Archived prototype; maintained as a record of earlier simulation and walking-robot experiments.
-
